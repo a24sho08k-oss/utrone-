@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "JARVIS AI",
+    "slug": "jarvis-ai-android",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.personal.jarvisai",
+      "versionCode": 1
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow JARVIS to listen when you tap the microphone.",
+          "speechRecognitionPermission": "Allow JARVIS to convert your speech to text."
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
